@@ -1,4 +1,5 @@
 window.DRESS_CHANGELOG=[
+  {"d": "2026-12-31", "commits": 4, "added": 1, "total": 3811, "compare": "https://github.com/Cute-Dress/Dress/compare/cda3c3b389c9413f55dbdc067e58921a4d40f2b6...94cfa52219403adf3eb1733a508023d7bd57e3a4", "run": "https://github.com/klcmo/dress-gallery/actions/runs/52925673943"},
   {"d": "2026-12-28", "commits": 0, "added": 12, "total": 3810, "compare": "https://github.com/Cute-Dress/Dress/compare/8b16df67a5e005e60d99301a4bfecacde926c0d0...cda3c3b389c9413f55dbdc067e58921a4d40f2b6", "run": "https://github.com/klcmo/dress-gallery/actions/runs/52250728269"},
   {"d": "2026-12-24", "commits": 3, "added": 2, "total": 3798, "compare": "https://github.com/Cute-Dress/Dress/compare/29c4bfa35def960226be5cd4d4bae18398a6b80d...8b16df67a5e005e60d99301a4bfecacde926c0d0", "run": "https://github.com/klcmo/dress-gallery/actions/runs/51532580011"},
   {"d": "2026-12-21", "commits": 4, "added": 11, "total": 3796, "compare": "https://github.com/Cute-Dress/Dress/compare/a02410536fc8872901f8d340eea0788dc89b68c9...29c4bfa35def960226be5cd4d4bae18398a6b80d", "run": "https://github.com/klcmo/dress-gallery/actions/runs/50747038733"},
