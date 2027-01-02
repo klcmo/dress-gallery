@@ -28,7 +28,7 @@
 
 ## 在线地址
 
-GitHub Pages：**https://2099742859-lgtm.github.io/dress-gallery/** —— 每次 push 到 `main` 自动重新部署。
+GitHub Pages：**https://klcmo.github.io/dress-gallery/** —— 每次 push 到 `main` 自动重新部署。
 
 ## 结构
 
@@ -98,7 +98,7 @@ python3 scripts/build_manifest.py --repo ../Dress --out data/images.js
 python3 scripts/append_changelog.py --file data/changelog.js \
   --date 2026-12-08 --commits 3 --added 12 --total 3738 \
   --compare https://github.com/Cute-Dress/Dress/compare/aaa...bbb \
-  --run https://github.com/2099742859-lgtm/dress-gallery/actions/runs/123
+  --run https://github.com/klcmo/dress-gallery/actions/runs/123
 ```
 
 同一天多次同步会合并成一条，最多保留 40 条。
